@@ -16,3 +16,5 @@ Instead of a simple website, the platform operates as a complete management syst
 - **Role:** Full-Stack Developer (Designing database schemas, writing backend logic, and building frontend interfaces).
 - **Backend:** Laravel, MySQL, OOP.
 - **Frontend:** Blade, JavaScript, HTML, CSS.
+
+ 🔗 https://fodern.org/login
